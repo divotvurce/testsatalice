@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<title>Přepadení z křoví</title>
+<style>
+  body {
+    background-color: #050505;
+    color: #d0cfcf;
+    font-family: "Georgia", serif;
+    text-align: center;
+    padding: 60px;
+  }
+  .scene {
+    background: rgba(30, 0, 0, 0.8);
+    border: 1px solid #550000;
+    border-radius: 10px;
+    padding: 25px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 0 20px #220000;
+  }
+  .choices a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 24px;
+    background-color: #440000;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  .choices a:hover {
+    background-color: #660000;
+  }
+</style>
+</head>
+<body>
+  <div class="scene">
+    <h2>🌑 Přepadení z křoví</h2>
+    <p>Šepot listí tě varoval pozdě.  
+    Z temnoty vyskočí <strong>goblin</strong> s křivým zubatým úsměvem.  
+    Jeho dech páchne krví a v ruce svírá zrezlý tesák.</p>
+    <p>Tvůj puls se zrychluje. Je čas jednat.</p>
+
+    <div class="choices">
+      <a href="boj.html">⚔️ Postavit se goblinovi</a>
+      <a href="utek.html">🏃 Utéct do houští</a>
+      <a href="vyjednavani.html">🕊️ Zkusit vyjednávat</a>
+    </div>
+  </div>
+  <img src="/images/goblin.webp" height="200" width="200">
+</body>
+</html>

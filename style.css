@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fffde7;
+  color: #333;
+  text-align: center;
+  margin: 40px;
+}
+
+p {
+    color: blueviolet;
+    text-align: start;
+    background-color: #333;
+}
+
+.mujsupernadpis {
+    color: red;
+    background-color: #fbc02d;
+    text-align: end;
+}
+
+img {
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ffeb3b;
+}
+
+img:hover {
+  border-radius: 10px;
+  box-shadow: 0 0 30px #d839c9;
+  width: 300px;;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 50%;
+}
+
+th, td {
+  border: 1px solid #999;
+  padding: 8px;
+}
+
+th {
+  background-color: #fff59d;
+}
+
+a {
+  color: #fbc02d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.button {
+  color: rgb(254, 254, 254);
+  background-color: #0acf73;
+  border: 1px solid #000000;
+  padding: 8px 24px;
+}
+.button-youtube {
+  color: rgb(209, 209, 209);
+  background-color: #e50d23;
+  border: 2px solid #000000;
+  padding: 8px;
+}
+
+.button:hover {
+  color: rgb(22, 22, 22);
+  background-color: #fff7ae;
+  border: 1px solid #000000;
+  padding: 8px 24px;
+}

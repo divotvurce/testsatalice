@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<title>Tábor mrtvých</title>
+<style>
+  body {
+    background-color: #622424;
+    color: #d0cfcf;
+    font-family: "Georgia", serif;
+    text-align: center;
+    padding: 60px;
+  }
+  .scene {
+    background: rgba(20, 0, 20, 0.8);
+    border: 1px solid #330033;
+    border-radius: 10px;
+    padding: 25px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 0 25px #a113a1;
+  }
+  .choices a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 24px;
+    background-color: #330033;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  .choices a:hover {
+    background-color: #af29af;
+  }
+</style>
+</head>
+<body>
+  <div class="scene">
+    <h2>💀 Tábor mrtvých</h2>
+    <p>Vzduch je těžký a páchne spáleninou.  
+    V popelu praskají uhlíky dávno zaniklého tábora.  
+    Mezi rozbitými štíty a roztrhanými pytli leží <strong>kostlivec</strong>,  
+    který se pomalu zvedá — oči mu planou mrtvým modrým světlem.</p>
+    <p>Cítíš, jak se ti svírá hrdlo. Něco z minulosti se probouzí.</p>
+
+    <div class="choices">
+      <a href="boj_kostlivec.html">⚔️ Zaútočit na kostlivce</a>
+      <a href="prohledat_tabor.html">🔍 Prohledat zbytky tábora</a>
+      <a href="ustoupit.html">🚶 Tiše ustoupit do tmy</a>
+    </div>
+  </div>
+  <img src="/images/skeleton.webp" height="200" width="200">
+</body>
+</html>
